@@ -47,7 +47,7 @@
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-16" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="preco: DECIMAL(7,2)" vertex="1">
           <mxGeometry height="30" width="170" y="116" as="geometry" />
         </mxCell>
-        <mxCell id="gfPTvFaxfTM_oPrv5FSi-18" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="tarja: VARCHAR(20)" vertex="1">
+        <mxCell id="gfPTvFaxfTM_oPrv5FSi-18" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="tarja: ENUM" vertex="1">
           <mxGeometry height="30" width="170" y="146" as="geometry" />
         </mxCell>
         <mxCell id="pgJ04JLwwncrba1CJVro-1" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="cod_barras CHAR(14)" vertex="1">
