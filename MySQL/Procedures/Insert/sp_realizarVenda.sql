@@ -17,7 +17,7 @@ CREATE PROCEDURE sp_realizarVenda (
 	IN p_id_Cliente INT,
 	IN p_id_Funcionario INT,
 	IN p_nfe VARCHAR(100),
-	IN p_canal_Venda VARCHAR(20),
+	IN p_canal_Venda ENUM('Presencial', 'Aplicativo', 'Site', 'Pendente'),
 
 	-- Tabela: PagamentoVenda
 	IN p_forma_Pagamento VARCHAR(9),
@@ -85,9 +85,12 @@ BEGIN
 	INSERT INTO Tbl_Pagamento_Venda (id_Venda, forma_Pagamento, valor_Pago, valor_Recebido, troco, situacao) 
 	VALUES (v_id_Venda, p_forma_Pagamento, p_valor_Pago, p_valor_Recebido, v_troco, p_situacao);
 
-	SELECT 'Venda efetuada com sucesso';
-
 	COMMIT;
+ 
+	SELECT
+		v_id_Venda AS id_Venda,
+		v_valor_Total AS valor,
+		'Venda efetuada com sucesso' AS mensagem;
 END //
 
 DELIMITER ;

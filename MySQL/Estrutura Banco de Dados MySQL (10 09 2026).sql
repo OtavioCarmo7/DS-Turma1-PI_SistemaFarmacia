@@ -200,8 +200,8 @@ CREATE TABLE Tbl_Venda
 (
 	id INT PRIMARY KEY AUTO_INCREMENT,
 	id_Cliente INT NOT NULL,
-	id_Funcionario INT NOT NULL,
-	nfe VARCHAR(100) NOT NULL,
+	id_Funcionario INT NULL,
+	nfe VARCHAR(100) NULL,
 	valor DECIMAL(8,2) NOT NULL,
 	data_Venda DATETIME NOT NULL,
 	canal_Venda ENUM('Presencial', 'Aplicativo', 'Site', 'Pendente') NOT NULL DEFAULT 'Pendente',
