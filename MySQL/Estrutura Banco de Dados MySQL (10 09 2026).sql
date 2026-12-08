@@ -153,7 +153,7 @@ CREATE TABLE Tbl_Produto
 	nome VARCHAR(100) NOT NULL,
 	descricao VARCHAR(255) NOT NULL,
 	preco DECIMAL(7,2) NOT NULL,
-	tarja ENUM('isenta, amarela, vermelha, preta') DEFAULT 'isenta' NOT NULL,
+	tarja ENUM('isenta', 'amarela', 'vermelha', 'preta') DEFAULT 'isenta' NOT NULL,
     cod_barras CHAR(14) NOT NULL,
     foto_produto MEDIUMBLOB NULL
 );
@@ -291,7 +291,7 @@ SELECT * FROM Tbl_Produto;
 SELECT * FROM Tbl_Cliente;
 SELECT * FROM Tbl_Funcionario;
 INSERT INTO Tbl_Produto (nome, descricao, preco, tarja, foto_produto, cod_barras) VALUES
-('dipirona', 'remedio de dor de cabeça', 20.00, 'livre', '', '23456789012344');
+('teste', 'remedio teste', 0.1, 'isenta', '', '23456789012345');
 
 -- ===== TESTE 1: venda com 2 produtos, pagamento em dinheiro com troco =====
 
@@ -325,3 +325,7 @@ CALL sp_ViewContaCliente (7);
 -- == ViewCliente
 
 CALL sp_ViewCliente (7);
+
+SET time_zone = '-03:00';
+-- Ou, se o servidor tiver as tabelas de fuso carregadas:
+SET time_zone = 'America/Sao_Paulo';
