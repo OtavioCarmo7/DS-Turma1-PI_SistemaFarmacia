@@ -7,6 +7,8 @@
 
 DELIMITER //
 
+DROP PROCEDURE IF EXISTS sp_anonimizarCliente//
+
 CREATE PROCEDURE sp_anonimizarCliente(
     IN p_idUsuario INT
 )
@@ -58,6 +60,19 @@ BEGIN
                 complemento = NULL,
                 referencia = NULL
             WHERE id_Cliente = v_idCliente;
+		END IF;
+        
+		UPDATE Tbl_Cliente
+		SET
+		status = 'deletado'
+		WHERE id = v_idCliente;
+            
+         IF v_idCliente IS NOT NULL THEN
+            -- Limpa complemento/referência/número no vínculo do cliente
+            UPDATE Tbl_Cliente
+            SET
+                status = 'deletado'
+            WHERE id = v_idCliente;
 		END IF;
 
     COMMIT;

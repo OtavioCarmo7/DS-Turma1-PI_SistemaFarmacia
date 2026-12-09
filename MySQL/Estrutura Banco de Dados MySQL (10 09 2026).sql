@@ -71,6 +71,7 @@ CREATE TABLE Tbl_Cliente
 	id INT PRIMARY KEY AUTO_INCREMENT,
 	id_Usuario INT NOT NULL,
 	aceita_Ofertas BIT,
+    status ENUM('ativo','deletado'),
 	FOREIGN KEY (id_Usuario) REFERENCES Tbl_Usuario(id)
 );
 
@@ -155,7 +156,8 @@ CREATE TABLE Tbl_Produto
 	preco DECIMAL(7,2) NOT NULL,
 	tarja ENUM('isenta', 'amarela', 'vermelha', 'preta') DEFAULT 'isenta' NOT NULL,
     cod_barras CHAR(14) NOT NULL,
-    foto_produto MEDIUMBLOB NULL
+    foto_produto MEDIUMBLOB NULL,
+	status ENUM('disponivel','indisponivel')
 );
 
 CREATE TABLE Tbl_Compra
@@ -325,6 +327,11 @@ CALL sp_ViewContaCliente (7);
 -- == ViewCliente
 
 CALL sp_ViewCliente (7);
+
+-- == anonimizarCliente
+SELECT * FROM Tbl_Cliente;
+SELECT * FROM Tbl_Usuario;
+CALL sp_anonimizarCliente (12);
 
 SET time_zone = '-03:00';
 -- Ou, se o servidor tiver as tabelas de fuso carregadas:
