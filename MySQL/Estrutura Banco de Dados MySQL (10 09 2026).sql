@@ -80,8 +80,8 @@ CREATE TABLE Tbl_Funcionario
 	id INT PRIMARY KEY AUTO_INCREMENT,
 	id_Usuario INT NOT NULL,
 	data_Admissao DATE NOT NULL,
-	cargo VARCHAR(50) NOT NULL,
-	situacao ENUM('Ativo', 'Afastado', 'Demitido', 'Pendente') NOT NULL DEFAULT 'Pendente',
+	cargo ENUM('administrador', 'gerente', 'atendente', 'farmacêutico') NOT NULL,
+	situacao ENUM('ativo', 'afastado', 'demitido', 'pendente') NOT NULL DEFAULT 'pendente',
 	FOREIGN KEY (id_Usuario) REFERENCES Tbl_Usuario(id)
 );
 
@@ -206,7 +206,7 @@ CREATE TABLE Tbl_Venda
 	nfe VARCHAR(100) NULL,
 	valor DECIMAL(8,2) NOT NULL,
 	data_Venda DATETIME NOT NULL,
-	canal_Venda ENUM('Presencial', 'Aplicativo', 'Site', 'Pendente') NOT NULL DEFAULT 'Pendente',
+	canal_Venda ENUM('presencial', 'aplicativo', 'site', 'pendente') NOT NULL DEFAULT 'pendente',
     status_pagamento VARCHAR(24) NOT NULL DEFAULT 'pending',
     referencia VARCHAR(36) DEFAULT NULL,
 	mp_payment_id VARCHAR(100) DEFAULT NULL,
