@@ -16,7 +16,7 @@ CREATE PROCEDURE sp_AddFuncionario
 	IN p_nome VARCHAR(255),
 	IN p_cpf CHAR(11),
 	IN p_email VARCHAR(255),
-	IN p_senha VARCHAR(25),
+	IN p_senha VARCHAR(255),
 	IN p_data_Nasc DATE,
 
 	-- Funcionario
