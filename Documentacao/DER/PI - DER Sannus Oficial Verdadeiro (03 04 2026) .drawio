@@ -1,6 +1,10 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36">
   <diagram name="Página-1" id="n_HUfKCPq5Kk40ujp9wn">
+<<<<<<< HEAD
     <mxGraphModel dx="1863" dy="1739" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+=======
+    <mxGraphModel dx="2531" dy="2105" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -29,24 +33,33 @@
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-10" parent="gfPTvFaxfTM_oPrv5FSi-1" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="cargo: ENUM(&#39;administrador&#39;, &#39;gerente&#39;, &#39;atendente&#39;, &#39;farmacêutico&#39;)" vertex="1">
           <mxGeometry height="75" width="160" y="116" as="geometry" />
         </mxCell>
+<<<<<<< HEAD
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-11" parent="gfPTvFaxfTM_oPrv5FSi-1" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="situacao: ENUM(&#39;ativo&#39;, &#39;afastado&#39;, &#39;demitido&#39;, &#39;pendente&#39;)" vertex="1">
           <mxGeometry height="59" width="160" y="191" as="geometry" />
         </mxCell>
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-12" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="tbl_produto" vertex="1">
           <mxGeometry height="320" width="160" x="250" y="26" as="geometry" />
+=======
+        <mxCell id="gfPTvFaxfTM_oPrv5FSi-11" parent="gfPTvFaxfTM_oPrv5FSi-1" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="situacao: ENUM" vertex="1">
+          <mxGeometry height="30" width="160" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="gfPTvFaxfTM_oPrv5FSi-12" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="tbl_produto" vertex="1">
+          <mxGeometry height="251" width="170" x="230" y="70" as="geometry" />
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
         </mxCell>
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-13" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="id (PK): INT" vertex="1">
-          <mxGeometry height="30" width="160" y="26" as="geometry" />
+          <mxGeometry height="30" width="170" y="26" as="geometry" />
         </mxCell>
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-14" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="nome: VARCHAR(100)" vertex="1">
-          <mxGeometry height="30" width="160" y="56" as="geometry" />
+          <mxGeometry height="30" width="170" y="56" as="geometry" />
         </mxCell>
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-17" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="descricao: VARCHAR(255)" vertex="1">
-          <mxGeometry height="30" width="160" y="86" as="geometry" />
+          <mxGeometry height="30" width="170" y="86" as="geometry" />
         </mxCell>
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-16" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="preco: DECIMAL(7,2)" vertex="1">
-          <mxGeometry height="30" width="160" y="116" as="geometry" />
+          <mxGeometry height="30" width="170" y="116" as="geometry" />
         </mxCell>
+<<<<<<< HEAD
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-18" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="tarja: ENUM(&#39;isenta&#39;, &#39;amarela&#39;, &#39;vermelha&#39;, &#39;preta&#39;) DEFAULT &#39;isenta&#39;" vertex="1">
           <mxGeometry height="64" width="160" y="146" as="geometry" />
         </mxCell>
@@ -58,6 +71,16 @@
         </mxCell>
         <mxCell id="PWauHgs6cq1L_aW8QU1b-4" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="status:&amp;nbsp;ENUM(&#39;disponivel&#39;, &#39;indisponivel&#39;)" vertex="1">
           <mxGeometry height="40" width="160" y="280" as="geometry" />
+=======
+        <mxCell id="gfPTvFaxfTM_oPrv5FSi-18" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="tarja: ENUM" vertex="1">
+          <mxGeometry height="30" width="170" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="pgJ04JLwwncrba1CJVro-1" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="cod_barras CHAR(14)" vertex="1">
+          <mxGeometry height="30" width="170" y="176" as="geometry" />
+        </mxCell>
+        <mxCell id="pgJ04JLwwncrba1CJVro-2" parent="gfPTvFaxfTM_oPrv5FSi-12" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="foto_produto:&amp;nbsp;&lt;span&gt;MEDIUMBLOB&lt;/span&gt;" vertex="1">
+          <mxGeometry height="45" width="170" y="206" as="geometry" />
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
         </mxCell>
         <mxCell id="gfPTvFaxfTM_oPrv5FSi-19" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="tbl_estoque" vertex="1">
           <mxGeometry height="116" width="160" x="-80" y="-490" as="geometry" />
@@ -89,7 +112,11 @@
         <mxCell id="ibvd8HP852kkCmGUkPz6-12" parent="Zk0WDq7NNmlZj2c_EZXN-3" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="total_compra: DECIMAL(10,2)" vertex="1">
           <mxGeometry height="45" width="160" y="86" as="geometry" />
         </mxCell>
+<<<<<<< HEAD
         <mxCell id="IeKmc3HLVx5X_7LgcMbd-1" parent="Zk0WDq7NNmlZj2c_EZXN-3" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="data_compra: DATE" vertex="1">
+=======
+        <mxCell id="IeKmc3HLVx5X_7LgcMbd-1" parent="Zk0WDq7NNmlZj2c_EZXN-3" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="data_compra: DATETIME" vertex="1">
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
           <mxGeometry height="30" width="160" y="131" as="geometry" />
         </mxCell>
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-7" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="tbl_venda" vertex="1">
@@ -113,8 +140,13 @@
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-10" parent="Zk0WDq7NNmlZj2c_EZXN-7" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="data_venda: DATETIME" vertex="1">
           <mxGeometry height="30" width="200" y="176" as="geometry" />
         </mxCell>
+<<<<<<< HEAD
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-29" parent="Zk0WDq7NNmlZj2c_EZXN-7" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="canal_venda: ENUM(&#39;presencial&#39;, &#39;aplicativo&#39;, &#39;site&#39;, &#39;pendente&#39;) NOT NULL DEFAULT &#39;pendente&#39;" vertex="1">
           <mxGeometry height="59" width="200" y="206" as="geometry" />
+=======
+        <mxCell id="Zk0WDq7NNmlZj2c_EZXN-29" parent="Zk0WDq7NNmlZj2c_EZXN-7" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="canal_venda: ENUM" vertex="1">
+          <mxGeometry height="30" width="200" y="206" as="geometry" />
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
         </mxCell>
         <mxCell id="ZexTkRSUO7FSNKhkfwd1-3" parent="Zk0WDq7NNmlZj2c_EZXN-7" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="status_pagamento: VARCHAR(24)" vertex="1">
           <mxGeometry height="30" width="200" y="265" as="geometry" />
@@ -199,7 +231,11 @@
           <mxGeometry height="30" width="160" y="156" as="geometry" />
         </mxCell>
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1" vertex="1">
+<<<<<<< HEAD
           <mxGeometry height="30" width="60" x="320" y="346" as="geometry" />
+=======
+          <mxGeometry height="30" width="60" x="297" y="321" as="geometry" />
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
         </mxCell>
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
           <mxGeometry height="30" width="60" x="544" y="420" as="geometry" />
@@ -462,7 +498,11 @@
           <mxGeometry height="292" width="240" x="-413" y="400" as="geometry" />
         </mxCell>
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-104" parent="iWO74a1Q6wjWAnwGt8KI-32" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;align=center;fontSize=14;" value="tbl_pagamento_venda" vertex="1">
+<<<<<<< HEAD
           <mxGeometry height="240" width="180" y="26" as="geometry" />
+=======
+          <mxGeometry height="280" width="180" y="26" as="geometry" />
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
         </mxCell>
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-105" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="id (PK): INT" vertex="1">
           <mxGeometry height="30" width="180" y="26" as="geometry" />
@@ -473,6 +513,7 @@
         <mxCell id="Zk0WDq7NNmlZj2c_EZXN-109" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="fomar_pagamento: VARCHAR(9)" vertex="1">
           <mxGeometry height="54" width="180" y="86" as="geometry" />
         </mxCell>
+<<<<<<< HEAD
         <mxCell id="PWauHgs6cq1L_aW8QU1b-5" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="valor_pago: DECIMAL(10,2)" vertex="1">
           <mxGeometry height="30" width="180" y="140" as="geometry" />
         </mxCell>
@@ -481,6 +522,19 @@
         </mxCell>
         <mxCell id="iWO74a1Q6wjWAnwGt8KI-35" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="situacao: VARCHAR(8)" vertex="1">
           <mxGeometry height="40" width="180" y="200" as="geometry" />
+=======
+        <mxCell id="pgJ04JLwwncrba1CJVro-3" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="valor_pago: DECIMAL(10,2)" vertex="1">
+          <mxGeometry height="30" width="180" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="pgJ04JLwwncrba1CJVro-4" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="valor_recebido: DECIMAL(10,2)" vertex="1">
+          <mxGeometry height="40" width="180" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="pgJ04JLwwncrba1CJVro-5" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="troco: DECIMAL(10,2)" vertex="1">
+          <mxGeometry height="30" width="180" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="iWO74a1Q6wjWAnwGt8KI-35" parent="Zk0WDq7NNmlZj2c_EZXN-104" style="text;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;whiteSpace=wrap;html=1;" value="situacao: VARCHAR(8)" vertex="1">
+          <mxGeometry height="40" width="180" y="240" as="geometry" />
+>>>>>>> f13f256dfc909d078500d51bd169c1feb20bf96e
         </mxCell>
         <mxCell id="AaBNx8e2BAnCFHZjvUjW-5" parent="iWO74a1Q6wjWAnwGt8KI-32" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="N" vertex="1">
           <mxGeometry height="30" width="60" x="82" as="geometry" />
