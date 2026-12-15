@@ -71,7 +71,7 @@ CREATE TABLE Tbl_Cliente
 	id INT PRIMARY KEY AUTO_INCREMENT,
 	id_Usuario INT NOT NULL,
 	aceita_Ofertas BIT,
-    status ENUM('ativo','deletado'),
+    status ENUM('ativo','deletado') NOT NULL DEFAULT 'ativo',
 	FOREIGN KEY (id_Usuario) REFERENCES Tbl_Usuario(id)
 );
 
@@ -120,31 +120,6 @@ CREATE TABLE Tbl_Cliente_Endereco
 	FOREIGN KEY (id_Endereco) REFERENCES Tbl_Endereco(id),
 	FOREIGN KEY (id_Cliente) REFERENCES Tbl_Cliente(id)
 );
-
- SELECT
-            c.id,
-            u.nome,
-            u.email,
-            u.cpf,
-            e.logradouro,
-            te.telefone
-        FROM Tbl_Cliente c
-        INNER JOIN Tbl_Usuario u ON u.id = c.id_Usuario 
-        INNER JOIN Tbl_Cliente_Endereco ce ON c.id = ce.id_Cliente  
-        INNER JOIN Tbl_Endereco e ON e.id = ce.id_Endereco 
-        INNER JOIN Tbl_Telefone_Usuario te ON te.id_usuario = u.id
-        ORDER BY u.nome;
-SELECT * FROM Tbl_Cliente;
-SELECT * FROM Tbl_Usua;
-
-INSERT INTO Tbl_Endereco(cep, logradouro, bairro, cidade, uf) VALUES
-('05767350', 'Rua Doutor Renato Bueno Neto', 'Jardim Catanduva', 'São Paulo', 'SP');
-
-INSERT INTO Tbl_Cliente_Endereco(id_Endereco, id_Cliente, numero, complemento, referencia) VALUES
-(1, 1, '595', 'Casa', 'Rua da feira');
-
-INSERT INTO Tbl_Telefone_Usuario(id_Usuario, telefone) VALUES
-(1, '11992181212');
 
 -- TABELAS Produto, Compra, Lote, Estoque, ProdutoVenda, Venda, Forma de Pagamento
 
@@ -336,3 +311,28 @@ CALL sp_anonimizarCliente (12);
 SET time_zone = '-03:00';
 -- Ou, se o servidor tiver as tabelas de fuso carregadas:
 SET time_zone = 'America/Sao_Paulo';
+
+SELECT
+            c.id,
+            u.nome,
+            u.email,
+            u.cpf,
+            e.logradouro,
+            te.telefone
+        FROM Tbl_Cliente c
+        INNER JOIN Tbl_Usuario u ON u.id = c.id_Usuario 
+        INNER JOIN Tbl_Cliente_Endereco ce ON c.id = ce.id_Cliente  
+        INNER JOIN Tbl_Endereco e ON e.id = ce.id_Endereco 
+        INNER JOIN Tbl_Telefone_Usuario te ON te.id_usuario = u.id
+        ORDER BY u.nome;
+SELECT * FROM Tbl_Cliente;
+SELECT * FROM Tbl_Usua;
+
+INSERT INTO Tbl_Endereco(cep, logradouro, bairro, cidade, uf) VALUES
+('05767350', 'Rua Doutor Renato Bueno Neto', 'Jardim Catanduva', 'São Paulo', 'SP');
+
+INSERT INTO Tbl_Cliente_Endereco(id_Endereco, id_Cliente, numero, complemento, referencia) VALUES
+(1, 1, '595', 'Casa', 'Rua da feira');
+
+INSERT INTO Tbl_Telefone_Usuario(id_Usuario, telefone) VALUES
+(1, '11992181212');
