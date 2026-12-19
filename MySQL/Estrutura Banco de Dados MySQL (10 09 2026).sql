@@ -303,6 +303,10 @@ CALL sp_ViewContaCliente (7);
 
 CALL sp_ViewCliente (7);
 
+-- == ViewEstoque
+
+CALL sp_ViewQntProduto('23456789012344');
+
 -- == anonimizarCliente
 SELECT * FROM Tbl_Cliente;
 SELECT * FROM Tbl_Usuario;
