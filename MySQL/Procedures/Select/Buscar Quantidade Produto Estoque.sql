@@ -58,6 +58,4 @@ BEGIN
 	WHERE ID_Ordem = 1; -- Filtra para trazer apenas os dados do lote mais próximo de vencer
 	
     COMMIT;
-    
-	END;
 END //
